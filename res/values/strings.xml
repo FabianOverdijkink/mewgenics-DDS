@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="uitleg">Zet tijdens Mewgenics de knoppen van een gevecht (abilities, passives, items) op het onderste scherm en geeft je tikken door aan het spel. Werkt alleen als GameNative vooraan staat. Er wordt niets opgeslagen of verstuurd.</string>
+</resources>
